@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "IFDeHpvWjF2tDJAjPi2dAlqh41M8Bt6u4rUotFx9Yho=",
+  "Source": "MyWebApi.Api",
+  "BasePath": "_content/MyWebApi.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

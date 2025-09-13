@@ -1,0 +1,615 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|solutionrelative:mywebapi.application\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2514AE0-96BC-4141-80C3-837AF2F549F3}|MyWebApi.Api\\MyWebApi.Api.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2514AE0-96BC-4141-80C3-837AF2F549F3}|MyWebApi.Api\\MyWebApi.Api.csproj|solutionrelative:mywebapi.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2514AE0-96BC-4141-80C3-837AF2F549F3}|MyWebApi.Api\\MyWebApi.Api.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.api\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2514AE0-96BC-4141-80C3-837AF2F549F3}|MyWebApi.Api\\MyWebApi.Api.csproj|solutionrelative:mywebapi.api\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.application\\services\\authservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|solutionrelative:mywebapi.application\\services\\authservice .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2514AE0-96BC-4141-80C3-837AF2F549F3}|MyWebApi.Api\\MyWebApi.Api.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2514AE0-96BC-4141-80C3-837AF2F549F3}|MyWebApi.Api\\MyWebApi.Api.csproj|solutionrelative:mywebapi.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.application\\interfaces\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|solutionrelative:mywebapi.application\\interfaces\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.application\\dtos\\authentication\\registerstudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|solutionrelative:mywebapi.application\\dtos\\authentication\\registerstudentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{795EFA73-52EE-4D9F-BDE4-8B92B8918AB9}|MyWebApi.Infrastructure\\MyWebApi.Infrastructure.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{795EFA73-52EE-4D9F-BDE4-8B92B8918AB9}|MyWebApi.Infrastructure\\MyWebApi.Infrastructure.csproj|solutionrelative:mywebapi.infrastructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BE35499-D52D-4996-8EB3-1EE090C27C0B}|MyWebApi.Domain\\MyWebApi.Domain.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.domain\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BE35499-D52D-4996-8EB3-1EE090C27C0B}|MyWebApi.Domain\\MyWebApi.Domain.csproj|solutionrelative:mywebapi.domain\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{795EFA73-52EE-4D9F-BDE4-8B92B8918AB9}|MyWebApi.Infrastructure\\MyWebApi.Infrastructure.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.infrastructure\\repositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{795EFA73-52EE-4D9F-BDE4-8B92B8918AB9}|MyWebApi.Infrastructure\\MyWebApi.Infrastructure.csproj|solutionrelative:mywebapi.infrastructure\\repositories\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.application\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|solutionrelative:mywebapi.application\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.application\\interfaces\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|solutionrelative:mywebapi.application\\interfaces\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.application\\dtos\\authentication\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|solutionrelative:mywebapi.application\\dtos\\authentication\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.application\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|solutionrelative:mywebapi.application\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.application\\dtos\\authentication\\authenticationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|solutionrelative:mywebapi.application\\dtos\\authentication\\authenticationresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.application\\dtos\\students\\studentcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|solutionrelative:mywebapi.application\\dtos\\students\\studentcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BE35499-D52D-4996-8EB3-1EE090C27C0B}|MyWebApi.Domain\\MyWebApi.Domain.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.domain\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BE35499-D52D-4996-8EB3-1EE090C27C0B}|MyWebApi.Domain\\MyWebApi.Domain.csproj|solutionrelative:mywebapi.domain\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2514AE0-96BC-4141-80C3-837AF2F549F3}|MyWebApi.Api\\MyWebApi.Api.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.api\\mywebapi.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C2514AE0-96BC-4141-80C3-837AF2F549F3}|MyWebApi.Api\\MyWebApi.Api.csproj|solutionrelative:mywebapi.api\\mywebapi.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.application\\mywebapi.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|solutionrelative:mywebapi.application\\mywebapi.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2514AE0-96BC-4141-80C3-837AF2F549F3}|MyWebApi.Api\\MyWebApi.Api.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C2514AE0-96BC-4141-80C3-837AF2F549F3}|MyWebApi.Api\\MyWebApi.Api.csproj|solutionrelative:mywebapi.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BE35499-D52D-4996-8EB3-1EE090C27C0B}|MyWebApi.Domain\\MyWebApi.Domain.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.domain\\mywebapi.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3BE35499-D52D-4996-8EB3-1EE090C27C0B}|MyWebApi.Domain\\MyWebApi.Domain.csproj|solutionrelative:mywebapi.domain\\mywebapi.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.application\\dtos\\classes\\classresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|solutionrelative:mywebapi.application\\dtos\\classes\\classresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.application\\dtos\\classes\\classcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|solutionrelative:mywebapi.application\\dtos\\classes\\classcreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{795EFA73-52EE-4D9F-BDE4-8B92B8918AB9}|MyWebApi.Infrastructure\\MyWebApi.Infrastructure.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.infrastructure\\mywebapi.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{795EFA73-52EE-4D9F-BDE4-8B92B8918AB9}|MyWebApi.Infrastructure\\MyWebApi.Infrastructure.csproj|solutionrelative:mywebapi.infrastructure\\mywebapi.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2096726-2531-4A9C-8140-EE8DD8CD19E1}|MyWebApi.Common\\MyWebApi.Common.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.common\\mywebapi.common.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{C2096726-2531-4A9C-8140-EE8DD8CD19E1}|MyWebApi.Common\\MyWebApi.Common.csproj|solutionrelative:mywebapi.common\\mywebapi.common.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2514AE0-96BC-4141-80C3-837AF2F549F3}|MyWebApi.Api\\MyWebApi.Api.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.api\\controllers\\classescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2514AE0-96BC-4141-80C3-837AF2F549F3}|MyWebApi.Api\\MyWebApi.Api.csproj|solutionrelative:mywebapi.api\\controllers\\classescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BE35499-D52D-4996-8EB3-1EE090C27C0B}|MyWebApi.Domain\\MyWebApi.Domain.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.domain\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BE35499-D52D-4996-8EB3-1EE090C27C0B}|MyWebApi.Domain\\MyWebApi.Domain.csproj|solutionrelative:mywebapi.domain\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BE35499-D52D-4996-8EB3-1EE090C27C0B}|MyWebApi.Domain\\MyWebApi.Domain.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.domain\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BE35499-D52D-4996-8EB3-1EE090C27C0B}|MyWebApi.Domain\\MyWebApi.Domain.csproj|solutionrelative:mywebapi.domain\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C2514AE0-96BC-4141-80C3-837AF2F549F3}|MyWebApi.Api\\MyWebApi.Api.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.api\\controllers\\teacherscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C2514AE0-96BC-4141-80C3-837AF2F549F3}|MyWebApi.Api\\MyWebApi.Api.csproj|solutionrelative:mywebapi.api\\controllers\\teacherscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{795EFA73-52EE-4D9F-BDE4-8B92B8918AB9}|MyWebApi.Infrastructure\\MyWebApi.Infrastructure.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.infrastructure\\repositories\\studentcourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{795EFA73-52EE-4D9F-BDE4-8B92B8918AB9}|MyWebApi.Infrastructure\\MyWebApi.Infrastructure.csproj|solutionrelative:mywebapi.infrastructure\\repositories\\studentcourserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.application\\interfaces\\iclassservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|solutionrelative:mywebapi.application\\interfaces\\iclassservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.application\\dtos\\common\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB382912-D392-4B1B-A5EF-1764546685AA}|MyWebApi.Application\\MyWebApi.Application.csproj|solutionrelative:mywebapi.application\\dtos\\common\\coursedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BE35499-D52D-4996-8EB3-1EE090C27C0B}|MyWebApi.Domain\\MyWebApi.Domain.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.domain\\studentcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BE35499-D52D-4996-8EB3-1EE090C27C0B}|MyWebApi.Domain\\MyWebApi.Domain.csproj|solutionrelative:mywebapi.domain\\studentcourse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{795EFA73-52EE-4D9F-BDE4-8B92B8918AB9}|MyWebApi.Infrastructure\\MyWebApi.Infrastructure.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.infrastructure\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{795EFA73-52EE-4D9F-BDE4-8B92B8918AB9}|MyWebApi.Infrastructure\\MyWebApi.Infrastructure.csproj|solutionrelative:mywebapi.infrastructure\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{795EFA73-52EE-4D9F-BDE4-8B92B8918AB9}|MyWebApi.Infrastructure\\MyWebApi.Infrastructure.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.infrastructure\\migrations\\20250819111526_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{795EFA73-52EE-4D9F-BDE4-8B92B8918AB9}|MyWebApi.Infrastructure\\MyWebApi.Infrastructure.csproj|solutionrelative:mywebapi.infrastructure\\migrations\\20250819111526_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{795EFA73-52EE-4D9F-BDE4-8B92B8918AB9}|MyWebApi.Infrastructure\\MyWebApi.Infrastructure.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.infrastructure\\migrations\\20250823090613_studentcoursefix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{795EFA73-52EE-4D9F-BDE4-8B92B8918AB9}|MyWebApi.Infrastructure\\MyWebApi.Infrastructure.csproj|solutionrelative:mywebapi.infrastructure\\migrations\\20250823090613_studentcoursefix.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{795EFA73-52EE-4D9F-BDE4-8B92B8918AB9}|MyWebApi.Infrastructure\\MyWebApi.Infrastructure.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolutionusingrepositerypattern\\mywebapi.infrastructure\\migrations\\20250903122925_addidentityandstudentrelation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{795EFA73-52EE-4D9F-BDE4-8B92B8918AB9}|MyWebApi.Infrastructure\\MyWebApi.Infrastructure.csproj|solutionrelative:mywebapi.infrastructure\\migrations\\20250903122925_addidentityandstudentrelation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterStudentDto.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\DTOs\\Authentication\\RegisterStudentDto.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Application\\DTOs\\Authentication\\RegisterStudentDto.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\DTOs\\Authentication\\RegisterStudentDto.cs",
+              "RelativeToolTip": "MyWebApi.Application\\DTOs\\Authentication\\RegisterStudentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:12:08.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Application\\Interfaces\\IAuthService.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "MyWebApi.Application\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:39:34.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthService .cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\Services\\AuthService .cs",
+              "RelativeDocumentMoniker": "MyWebApi.Application\\Services\\AuthService .cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\Services\\AuthService .cs",
+              "RelativeToolTip": "MyWebApi.Application\\Services\\AuthService .cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAwC4AAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:42:08.046Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IStudentRepository.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\Interfaces\\IStudentRepository.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Application\\Interfaces\\IStudentRepository.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\Interfaces\\IStudentRepository.cs",
+              "RelativeToolTip": "MyWebApi.Application\\Interfaces\\IStudentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T14:29:49.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Domain\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Domain\\ApplicationUser.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Domain\\ApplicationUser.cs",
+              "RelativeToolTip": "MyWebApi.Domain\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:37:58.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Api\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Api\\Controllers\\StudentsController.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Api\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "MyWebApi.Api\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T08:26:35.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "MyWebApi.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABcAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T14:22:16.53Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Api\\Program.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Api\\Program.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Api\\Program.cs",
+              "RelativeToolTip": "MyWebApi.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T14:32:18.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Infrastructure\\Data\\AppDbContext.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Infrastructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "MyWebApi.Infrastructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T11:51:24.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\Services\\StudentService.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Application\\Services\\StudentService.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\Services\\StudentService.cs",
+              "RelativeToolTip": "MyWebApi.Application\\Services\\StudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T11:13:54.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\Interfaces\\IStudentService.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Application\\Interfaces\\IStudentService.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\Interfaces\\IStudentService.cs",
+              "RelativeToolTip": "MyWebApi.Application\\Interfaces\\IStudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:16:01.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Infrastructure\\Repositories\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Infrastructure\\Repositories\\StudentRepository.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Infrastructure\\Repositories\\StudentRepository.cs",
+              "RelativeToolTip": "MyWebApi.Infrastructure\\Repositories\\StudentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T06:38:39.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\DTOs\\Authentication\\LoginDto.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Application\\DTOs\\Authentication\\LoginDto.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\DTOs\\Authentication\\LoginDto.cs",
+              "RelativeToolTip": "MyWebApi.Application\\DTOs\\Authentication\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T14:38:48.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\Interfaces\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Application\\Interfaces\\IUnitOfWork.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\Interfaces\\IUnitOfWork.cs",
+              "RelativeToolTip": "MyWebApi.Application\\Interfaces\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T14:27:20.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "StudentCreateDto.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\DTOs\\Students\\StudentCreateDto.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Application\\DTOs\\Students\\StudentCreateDto.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\DTOs\\Students\\StudentCreateDto.cs",
+              "RelativeToolTip": "MyWebApi.Application\\DTOs\\Students\\StudentCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:18:13.637Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuthenticationResponseDto.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\DTOs\\Authentication\\AuthenticationResponseDto.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Application\\DTOs\\Authentication\\AuthenticationResponseDto.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\DTOs\\Authentication\\AuthenticationResponseDto.cs",
+              "RelativeToolTip": "MyWebApi.Application\\DTOs\\Authentication\\AuthenticationResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T13:38:22.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MyWebApi.Application.csproj",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\MyWebApi.Application.csproj",
+              "RelativeDocumentMoniker": "MyWebApi.Application\\MyWebApi.Application.csproj",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\MyWebApi.Application.csproj",
+              "RelativeToolTip": "MyWebApi.Application\\MyWebApi.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-03T09:32:39.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MyWebApi.Api.csproj",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Api\\MyWebApi.Api.csproj",
+              "RelativeDocumentMoniker": "MyWebApi.Api\\MyWebApi.Api.csproj",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Api\\MyWebApi.Api.csproj",
+              "RelativeToolTip": "MyWebApi.Api\\MyWebApi.Api.csproj",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-03T09:31:52.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "MyWebApi.Api\\appsettings.json",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Api\\appsettings.json",
+              "RelativeToolTip": "MyWebApi.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-03T11:01:55.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "20250903122925_AddIdentityAndStudentRelation.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Infrastructure\\Migrations\\20250903122925_AddIdentityAndStudentRelation.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Infrastructure\\Migrations\\20250903122925_AddIdentityAndStudentRelation.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Infrastructure\\Migrations\\20250903122925_AddIdentityAndStudentRelation.cs",
+              "RelativeToolTip": "MyWebApi.Infrastructure\\Migrations\\20250903122925_AddIdentityAndStudentRelation.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAywAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T12:29:25.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Student.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Domain\\Student.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Domain\\Student.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Domain\\Student.cs",
+              "RelativeToolTip": "MyWebApi.Domain\\Student.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAmwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T10:26:25.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "MyWebApi.Domain.csproj",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Domain\\MyWebApi.Domain.csproj",
+              "RelativeDocumentMoniker": "MyWebApi.Domain\\MyWebApi.Domain.csproj",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Domain\\MyWebApi.Domain.csproj",
+              "RelativeToolTip": "MyWebApi.Domain\\MyWebApi.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-03T09:34:18.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ClassResponseDto.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\DTOs\\Classes\\ClassResponseDto.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Application\\DTOs\\Classes\\ClassResponseDto.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\DTOs\\Classes\\ClassResponseDto.cs",
+              "RelativeToolTip": "MyWebApi.Application\\DTOs\\Classes\\ClassResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:58:05.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ClassCreateDto.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\DTOs\\Classes\\ClassCreateDto.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Application\\DTOs\\Classes\\ClassCreateDto.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\DTOs\\Classes\\ClassCreateDto.cs",
+              "RelativeToolTip": "MyWebApi.Application\\DTOs\\Classes\\ClassCreateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T10:58:02.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MyWebApi.Infrastructure.csproj",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Infrastructure\\MyWebApi.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "MyWebApi.Infrastructure\\MyWebApi.Infrastructure.csproj",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Infrastructure\\MyWebApi.Infrastructure.csproj",
+              "RelativeToolTip": "MyWebApi.Infrastructure\\MyWebApi.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-03T09:35:35.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "MyWebApi.Common.csproj",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Common\\MyWebApi.Common.csproj",
+              "RelativeDocumentMoniker": "MyWebApi.Common\\MyWebApi.Common.csproj",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Common\\MyWebApi.Common.csproj",
+              "RelativeToolTip": "MyWebApi.Common\\MyWebApi.Common.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-03T09:33:12.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ClassesController.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Api\\Controllers\\ClassesController.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Api\\Controllers\\ClassesController.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Api\\Controllers\\ClassesController.cs",
+              "RelativeToolTip": "MyWebApi.Api\\Controllers\\ClassesController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T14:13:28.522Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Class.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Domain\\Class.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Domain\\Class.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Domain\\Class.cs",
+              "RelativeToolTip": "MyWebApi.Domain\\Class.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T10:23:48.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Domain\\Teacher.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Domain\\Teacher.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Domain\\Teacher.cs",
+              "RelativeToolTip": "MyWebApi.Domain\\Teacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T10:17:49.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TeachersController.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Api\\Controllers\\TeachersController.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Api\\Controllers\\TeachersController.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Api\\Controllers\\TeachersController.cs",
+              "RelativeToolTip": "MyWebApi.Api\\Controllers\\TeachersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-02T10:17:37.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "StudentCourseRepository.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Infrastructure\\Repositories\\StudentCourseRepository.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Infrastructure\\Repositories\\StudentCourseRepository.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Infrastructure\\Repositories\\StudentCourseRepository.cs",
+              "RelativeToolTip": "MyWebApi.Infrastructure\\Repositories\\StudentCourseRepository.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T12:30:44.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IClassService.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\Interfaces\\IClassService.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Application\\Interfaces\\IClassService.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\Interfaces\\IClassService.cs",
+              "RelativeToolTip": "MyWebApi.Application\\Interfaces\\IClassService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T14:43:23.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CourseDto.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\DTOs\\Common\\CourseDto.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Application\\DTOs\\Common\\CourseDto.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Application\\DTOs\\Common\\CourseDto.cs",
+              "RelativeToolTip": "MyWebApi.Application\\DTOs\\Common\\CourseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T11:45:12.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "StudentCourse.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Domain\\StudentCourse.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Domain\\StudentCourse.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Domain\\StudentCourse.cs",
+              "RelativeToolTip": "MyWebApi.Domain\\StudentCourse.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T08:11:43.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20250823090613_StudentCourseFix.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Infrastructure\\Migrations\\20250823090613_StudentCourseFix.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Infrastructure\\Migrations\\20250823090613_StudentCourseFix.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Infrastructure\\Migrations\\20250823090613_StudentCourseFix.cs",
+              "RelativeToolTip": "MyWebApi.Infrastructure\\Migrations\\20250823090613_StudentCourseFix.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T09:06:13.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Infrastructure\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Infrastructure\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Infrastructure\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "MyWebApi.Infrastructure\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T06:38:33.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "20250819111526_InitialCreate.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Infrastructure\\Migrations\\20250819111526_InitialCreate.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Infrastructure\\Migrations\\20250819111526_InitialCreate.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolutionUsingRepositeryPattern\\MyWebApi.Infrastructure\\Migrations\\20250819111526_InitialCreate.cs",
+              "RelativeToolTip": "MyWebApi.Infrastructure\\Migrations\\20250819111526_InitialCreate.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T06:38:30.761Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

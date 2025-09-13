@@ -1,0 +1,300 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|e:\\unifinelyearproject\\fyp\\authenticationandauthorization\\authenticationandauthorization\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|solutionrelative:authenticationandauthorization\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|e:\\unifinelyearproject\\fyp\\authenticationandauthorization\\authenticationandauthorization\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|solutionrelative:authenticationandauthorization\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|e:\\unifinelyearproject\\fyp\\authenticationandauthorization\\authenticationandauthorization\\seeddata\\identityseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|solutionrelative:authenticationandauthorization\\seeddata\\identityseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|e:\\unifinelyearproject\\fyp\\authenticationandauthorization\\authenticationandauthorization\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|solutionrelative:authenticationandauthorization\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|e:\\unifinelyearproject\\fyp\\authenticationandauthorization\\authenticationandauthorization\\controllers\\superadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|solutionrelative:authenticationandauthorization\\controllers\\superadmincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|e:\\unifinelyearproject\\fyp\\authenticationandauthorization\\authenticationandauthorization\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|solutionrelative:authenticationandauthorization\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|e:\\unifinelyearproject\\fyp\\authenticationandauthorization\\authenticationandauthorization\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|solutionrelative:authenticationandauthorization\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|e:\\unifinelyearproject\\fyp\\authenticationandauthorization\\authenticationandauthorization\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|solutionrelative:authenticationandauthorization\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|e:\\unifinelyearproject\\fyp\\authenticationandauthorization\\authenticationandauthorization\\services\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|solutionrelative:authenticationandauthorization\\services\\jwttokengenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|e:\\unifinelyearproject\\fyp\\authenticationandauthorization\\authenticationandauthorization\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|solutionrelative:authenticationandauthorization\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|e:\\unifinelyearproject\\fyp\\authenticationandauthorization\\authenticationandauthorization\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|solutionrelative:authenticationandauthorization\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|e:\\unifinelyearproject\\fyp\\authenticationandauthorization\\authenticationandauthorization\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|solutionrelative:authenticationandauthorization\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|e:\\unifinelyearproject\\fyp\\authenticationandauthorization\\authenticationandauthorization\\migrations\\20250911125655_updateapplicationuserentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|solutionrelative:authenticationandauthorization\\migrations\\20250911125655_updateapplicationuserentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|e:\\unifinelyearproject\\fyp\\authenticationandauthorization\\authenticationandauthorization\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|solutionrelative:authenticationandauthorization\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|e:\\unifinelyearproject\\fyp\\authenticationandauthorization\\authenticationandauthorization\\models\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|solutionrelative:authenticationandauthorization\\models\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|e:\\unifinelyearproject\\fyp\\authenticationandauthorization\\authenticationandauthorization\\migrations\\20250908105354_adduserprofiletable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|solutionrelative:authenticationandauthorization\\migrations\\20250908105354_adduserprofiletable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|e:\\unifinelyearproject\\fyp\\authenticationandauthorization\\authenticationandauthorization\\migrations\\20250908111946_updateidinuserprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{557FD983-2CE6-4EB0-B214-E8A7699B1E66}|AuthenticationAndAuthorization\\AuthenticationAndAuthorization.csproj|solutionrelative:authenticationandauthorization\\migrations\\20250908111946_updateidinuserprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\DTOs\\ProductDto.cs",
+              "RelativeDocumentMoniker": "AuthenticationAndAuthorization\\DTOs\\ProductDto.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\DTOs\\ProductDto.cs",
+              "RelativeToolTip": "AuthenticationAndAuthorization\\DTOs\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T10:47:30.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Product.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "AuthenticationAndAuthorization\\Models\\Product.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\Models\\Product.cs",
+              "RelativeToolTip": "AuthenticationAndAuthorization\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T10:43:53.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "AuthenticationAndAuthorization\\Controllers\\CustomerController.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "AuthenticationAndAuthorization\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T07:43:05.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SuperAdminController.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\Controllers\\SuperAdminController.cs",
+              "RelativeDocumentMoniker": "AuthenticationAndAuthorization\\Controllers\\SuperAdminController.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\Controllers\\SuperAdminController.cs",
+              "RelativeToolTip": "AuthenticationAndAuthorization\\Controllers\\SuperAdminController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-12T06:55:53.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\appsettings.json",
+              "RelativeDocumentMoniker": "AuthenticationAndAuthorization\\appsettings.json",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\appsettings.json",
+              "RelativeToolTip": "AuthenticationAndAuthorization\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-09T09:38:54.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\Program.cs",
+              "RelativeDocumentMoniker": "AuthenticationAndAuthorization\\Program.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\Program.cs",
+              "RelativeToolTip": "AuthenticationAndAuthorization\\Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAuwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T13:42:55.656Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IdentitySeeder.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\SeedData\\IdentitySeeder.cs",
+              "RelativeDocumentMoniker": "AuthenticationAndAuthorization\\SeedData\\IdentitySeeder.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\SeedData\\IdentitySeeder.cs",
+              "RelativeToolTip": "AuthenticationAndAuthorization\\SeedData\\IdentitySeeder.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAADYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T13:40:31.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "AuthenticationAndAuthorization\\Controllers\\AuthController.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "AuthenticationAndAuthorization\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAuwDkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T06:43:07.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "AuthenticationAndAuthorization\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "AuthenticationAndAuthorization\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T07:34:13.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "JwtTokenGenerator.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\Services\\JwtTokenGenerator.cs",
+              "RelativeDocumentMoniker": "AuthenticationAndAuthorization\\Services\\JwtTokenGenerator.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\Services\\JwtTokenGenerator.cs",
+              "RelativeToolTip": "AuthenticationAndAuthorization\\Services\\JwtTokenGenerator.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIA9wBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T06:48:31.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "AuthenticationAndAuthorization\\DTOs\\RegisterDto.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "AuthenticationAndAuthorization\\DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T10:43:21.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20250911125655_UpdateApplicationUserEntity.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\Migrations\\20250911125655_UpdateApplicationUserEntity.cs",
+              "RelativeDocumentMoniker": "AuthenticationAndAuthorization\\Migrations\\20250911125655_UpdateApplicationUserEntity.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\Migrations\\20250911125655_UpdateApplicationUserEntity.cs",
+              "RelativeToolTip": "AuthenticationAndAuthorization\\Migrations\\20250911125655_UpdateApplicationUserEntity.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T12:56:56.423Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "AuthenticationAndAuthorization\\DTOs\\LoginDto.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "AuthenticationAndAuthorization\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T13:23:55.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "AuthenticationAndAuthorization\\Models\\ApplicationUser.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "AuthenticationAndAuthorization\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T07:34:22.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20250908105354_AddUserProfileTable.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\Migrations\\20250908105354_AddUserProfileTable.cs",
+              "RelativeDocumentMoniker": "AuthenticationAndAuthorization\\Migrations\\20250908105354_AddUserProfileTable.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\Migrations\\20250908105354_AddUserProfileTable.cs",
+              "RelativeToolTip": "AuthenticationAndAuthorization\\Migrations\\20250908105354_AddUserProfileTable.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T10:53:54.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UserProfile.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\Models\\UserProfile.cs",
+              "RelativeDocumentMoniker": "AuthenticationAndAuthorization\\Models\\UserProfile.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\Models\\UserProfile.cs",
+              "RelativeToolTip": "AuthenticationAndAuthorization\\Models\\UserProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T10:41:22.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20250908111946_UpdateIDInUserProfile.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\Migrations\\20250908111946_UpdateIDInUserProfile.cs",
+              "RelativeDocumentMoniker": "AuthenticationAndAuthorization\\Migrations\\20250908111946_UpdateIDInUserProfile.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\AuthenticationAndAuthorization\\AuthenticationAndAuthorization\\Migrations\\20250908111946_UpdateIDInUserProfile.cs",
+              "RelativeToolTip": "AuthenticationAndAuthorization\\Migrations\\20250908111946_UpdateIDInUserProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T11:19:47.105Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

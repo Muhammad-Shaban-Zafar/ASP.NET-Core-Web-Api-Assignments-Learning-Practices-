@@ -1,0 +1,471 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\services\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\features\\students\\queries\\getstudentbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\features\\students\\queries\\getstudentbyidhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\features\\students\\commands\\createstudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\features\\students\\commands\\createstudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\features\\students\\commands\\createstudenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\features\\students\\commands\\createstudenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\interfaces\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\interfaces\\istudentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\features\\students\\queries\\getallstudentshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\features\\students\\queries\\getallstudentshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\features\\students\\commands\\updatestudenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\features\\students\\commands\\updatestudenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\features\\students\\commands\\deletestudenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\features\\students\\commands\\deletestudenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\features\\students\\queries\\getallstudentsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\features\\students\\queries\\getallstudentsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\common\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\common\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\features\\students\\commands\\deletestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\features\\students\\commands\\deletestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\features\\students\\commands\\updatestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\features\\students\\commands\\updatestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\features\\students\\queries\\getstudentbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\features\\students\\queries\\getstudentbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\validators\\getstudentbyidvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\validators\\getstudentbyidvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\validators\\createstudentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\validators\\createstudentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\validators\\deletestudentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\validators\\deletestudentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\validators\\updatestudentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\validators\\updatestudentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\mappings\\studentprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\mappings\\studentprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|e:\\unifinelyearproject\\fyp\\crudusinginterfaceandserviceswithmediatr\\crudusinginterfaceandserviceswithmediatr\\migrations\\20250728062250_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9D8E798-0E84-4ECE-9337-C2D3DCA8AB0A}|CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj|solutionrelative:crudusinginterfaceandserviceswithmediatr\\migrations\\20250728062250_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\Controllers\\StudentsController.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAxwG4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T06:52:58.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GetStudentByIdHandler.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Queries\\GetStudentByIdHandler.cs",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Queries\\GetStudentByIdHandler.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Queries\\GetStudentByIdHandler.cs",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Queries\\GetStudentByIdHandler.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T09:40:38.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateStudentCommand.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Commands\\CreateStudentCommand.cs",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Commands\\CreateStudentCommand.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Commands\\CreateStudentCommand.cs",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Commands\\CreateStudentCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T06:46:23.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateStudentHandler.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Commands\\CreateStudentHandler.cs",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Commands\\CreateStudentHandler.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Commands\\CreateStudentHandler.cs",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Commands\\CreateStudentHandler.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T06:48:06.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IStudentService.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Interfaces\\IStudentService.cs",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\Interfaces\\IStudentService.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Interfaces\\IStudentService.cs",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\Interfaces\\IStudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T06:50:27.644Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Services\\StudentService.cs",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\Services\\StudentService.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Services\\StudentService.cs",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\Services\\StudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T06:51:29.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Program.cs",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\Program.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Program.cs",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T06:20:41.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GetAllStudentsHandler.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Queries\\GetAllStudentsHandler.cs",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Queries\\GetAllStudentsHandler.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Queries\\GetAllStudentsHandler.cs",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Queries\\GetAllStudentsHandler.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T09:36:32.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UpdateStudentHandler.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Commands\\UpdateStudentHandler.cs",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Commands\\UpdateStudentHandler.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Commands\\UpdateStudentHandler.cs",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Commands\\UpdateStudentHandler.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T09:43:01.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DeleteStudentHandler.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Commands\\DeleteStudentHandler.cs",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Commands\\DeleteStudentHandler.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Commands\\DeleteStudentHandler.cs",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Commands\\DeleteStudentHandler.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T09:46:18.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GetAllStudentsQuery.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Queries\\GetAllStudentsQuery.cs",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Queries\\GetAllStudentsQuery.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Queries\\GetAllStudentsQuery.cs",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Queries\\GetAllStudentsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T09:35:55.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Result.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Common\\Result.cs",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\Common\\Result.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Common\\Result.cs",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\Common\\Result.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-08T12:55:36.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Student.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\Models\\Student.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Models\\Student.cs",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T05:55:17.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\appsettings.json",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\appsettings.json",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\appsettings.json",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-28T06:19:18.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-06T14:25:02.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DeleteStudentCommand.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Commands\\DeleteStudentCommand.cs",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Commands\\DeleteStudentCommand.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Commands\\DeleteStudentCommand.cs",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Commands\\DeleteStudentCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T09:45:30.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UpdateStudentCommand.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Commands\\UpdateStudentCommand.cs",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Commands\\UpdateStudentCommand.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Commands\\UpdateStudentCommand.cs",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Commands\\UpdateStudentCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T09:42:40.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GetStudentByIdQuery.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Queries\\GetStudentByIdQuery.cs",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Queries\\GetStudentByIdQuery.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Queries\\GetStudentByIdQuery.cs",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\Features\\Students\\Queries\\GetStudentByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T09:39:54.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "GetStudentByIdValidator.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Validators\\GetStudentByIdValidator.cs",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\Validators\\GetStudentByIdValidator.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Validators\\GetStudentByIdValidator.cs",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\Validators\\GetStudentByIdValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T09:37:04.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CreateStudentValidator.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Validators\\CreateStudentValidator.cs",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\Validators\\CreateStudentValidator.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Validators\\CreateStudentValidator.cs",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\Validators\\CreateStudentValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T09:14:24.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T05:54:49.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DeleteStudentValidator.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Validators\\DeleteStudentValidator.cs",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\Validators\\DeleteStudentValidator.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Validators\\DeleteStudentValidator.cs",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\Validators\\DeleteStudentValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T09:37:28.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "UpdateStudentValidator.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Validators\\UpdateStudentValidator.cs",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\Validators\\UpdateStudentValidator.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Validators\\UpdateStudentValidator.cs",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\Validators\\UpdateStudentValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T09:36:04.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "StudentProfile.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Mappings\\StudentProfile.cs",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\Mappings\\StudentProfile.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Mappings\\StudentProfile.cs",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\Mappings\\StudentProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T13:18:08.059Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CrudUsingInterfaceAndServicesWithMediatr.http",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.http",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.http",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.http",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-08-06T06:05:19.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CrudUsingInterfaceAndServicesWithMediatr.csproj",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr.csproj",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAswBwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-29T13:58:11.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\WeatherForecast.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\WeatherForecast.cs",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T09:34:31.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20250728062250_InitialCreate.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Migrations\\20250728062250_InitialCreate.cs",
+              "RelativeDocumentMoniker": "CrudUsingInterfaceAndServicesWithMediatr\\Migrations\\20250728062250_InitialCreate.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\CrudUsingInterfaceAndServicesWithMediatr\\CrudUsingInterfaceAndServicesWithMediatr\\Migrations\\20250728062250_InitialCreate.cs",
+              "RelativeToolTip": "CrudUsingInterfaceAndServicesWithMediatr\\Migrations\\20250728062250_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-28T06:22:51.213Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

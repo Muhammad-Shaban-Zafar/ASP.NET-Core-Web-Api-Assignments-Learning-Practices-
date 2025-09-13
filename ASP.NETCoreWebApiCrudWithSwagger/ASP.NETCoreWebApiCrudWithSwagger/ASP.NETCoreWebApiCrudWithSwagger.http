@@ -1,0 +1,6 @@
+@ASP.NETCoreWebApiCrudWithSwagger_HostAddress = http://localhost:5138
+
+GET {{ASP.NETCoreWebApiCrudWithSwagger_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

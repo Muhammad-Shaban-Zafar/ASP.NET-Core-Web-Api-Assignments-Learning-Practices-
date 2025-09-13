@@ -1,0 +1,183 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\UniFinelYearProject\\FYP\\ASP.NETCoreWebApiCrudWithSwagger\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{261D4537-7E64-42D5-955D-EDA966B38658}|ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger.csproj|e:\\unifinelyearproject\\fyp\\asp.netcorewebapicrudwithswagger\\asp.netcorewebapicrudwithswagger\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{261D4537-7E64-42D5-955D-EDA966B38658}|ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger.csproj|solutionrelative:asp.netcorewebapicrudwithswagger\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261D4537-7E64-42D5-955D-EDA966B38658}|ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger.csproj|e:\\unifinelyearproject\\fyp\\asp.netcorewebapicrudwithswagger\\asp.netcorewebapicrudwithswagger\\controllers\\studentapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{261D4537-7E64-42D5-955D-EDA966B38658}|ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger.csproj|solutionrelative:asp.netcorewebapicrudwithswagger\\controllers\\studentapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261D4537-7E64-42D5-955D-EDA966B38658}|ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger.csproj|e:\\unifinelyearproject\\fyp\\asp.netcorewebapicrudwithswagger\\asp.netcorewebapicrudwithswagger\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{261D4537-7E64-42D5-955D-EDA966B38658}|ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger.csproj|solutionrelative:asp.netcorewebapicrudwithswagger\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261D4537-7E64-42D5-955D-EDA966B38658}|ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger.csproj|e:\\unifinelyearproject\\fyp\\asp.netcorewebapicrudwithswagger\\asp.netcorewebapicrudwithswagger\\models\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{261D4537-7E64-42D5-955D-EDA966B38658}|ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger.csproj|solutionrelative:asp.netcorewebapicrudwithswagger\\models\\entities\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261D4537-7E64-42D5-955D-EDA966B38658}|ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger.csproj|e:\\unifinelyearproject\\fyp\\asp.netcorewebapicrudwithswagger\\asp.netcorewebapicrudwithswagger\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{261D4537-7E64-42D5-955D-EDA966B38658}|ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger.csproj|solutionrelative:asp.netcorewebapicrudwithswagger\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261D4537-7E64-42D5-955D-EDA966B38658}|ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger.csproj|e:\\unifinelyearproject\\fyp\\asp.netcorewebapicrudwithswagger\\asp.netcorewebapicrudwithswagger\\models\\addemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{261D4537-7E64-42D5-955D-EDA966B38658}|ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger.csproj|solutionrelative:asp.netcorewebapicrudwithswagger\\models\\addemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261D4537-7E64-42D5-955D-EDA966B38658}|ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger.csproj|e:\\unifinelyearproject\\fyp\\asp.netcorewebapicrudwithswagger\\asp.netcorewebapicrudwithswagger\\models\\updateemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{261D4537-7E64-42D5-955D-EDA966B38658}|ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger.csproj|solutionrelative:asp.netcorewebapicrudwithswagger\\models\\updateemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261D4537-7E64-42D5-955D-EDA966B38658}|ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger.csproj|e:\\unifinelyearproject\\fyp\\asp.netcorewebapicrudwithswagger\\asp.netcorewebapicrudwithswagger\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{261D4537-7E64-42D5-955D-EDA966B38658}|ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger.csproj|solutionrelative:asp.netcorewebapicrudwithswagger\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261D4537-7E64-42D5-955D-EDA966B38658}|ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger.csproj|e:\\unifinelyearproject\\fyp\\asp.netcorewebapicrudwithswagger\\asp.netcorewebapicrudwithswagger\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{261D4537-7E64-42D5-955D-EDA966B38658}|ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger.csproj|solutionrelative:asp.netcorewebapicrudwithswagger\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261D4537-7E64-42D5-955D-EDA966B38658}|ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger.csproj|e:\\unifinelyearproject\\fyp\\asp.netcorewebapicrudwithswagger\\asp.netcorewebapicrudwithswagger\\migrations\\20250722074713_initial migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{261D4537-7E64-42D5-955D-EDA966B38658}|ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger.csproj|solutionrelative:asp.netcorewebapicrudwithswagger\\migrations\\20250722074713_initial migration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "ASP.NETCoreWebApiCrudWithSwagger\\Controllers\\EmployeesController.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "ASP.NETCoreWebApiCrudWithSwagger\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAYwGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T09:41:40.081Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20250722074713_initial migration.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger\\Migrations\\20250722074713_initial migration.cs",
+              "RelativeDocumentMoniker": "ASP.NETCoreWebApiCrudWithSwagger\\Migrations\\20250722074713_initial migration.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger\\Migrations\\20250722074713_initial migration.cs",
+              "RelativeToolTip": "ASP.NETCoreWebApiCrudWithSwagger\\Migrations\\20250722074713_initial migration.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T07:47:13.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger\\Program.cs",
+              "RelativeDocumentMoniker": "ASP.NETCoreWebApiCrudWithSwagger\\Program.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger\\Program.cs",
+              "RelativeToolTip": "ASP.NETCoreWebApiCrudWithSwagger\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T07:33:40.225Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger\\appsettings.json",
+              "RelativeDocumentMoniker": "ASP.NETCoreWebApiCrudWithSwagger\\appsettings.json",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger\\appsettings.json",
+              "RelativeToolTip": "ASP.NETCoreWebApiCrudWithSwagger\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-22T07:28:24.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "ASP.NETCoreWebApiCrudWithSwagger\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "ASP.NETCoreWebApiCrudWithSwagger\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T07:15:40.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger\\Models\\Entities\\Employee.cs",
+              "RelativeDocumentMoniker": "ASP.NETCoreWebApiCrudWithSwagger\\Models\\Entities\\Employee.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger\\Models\\Entities\\Employee.cs",
+              "RelativeToolTip": "ASP.NETCoreWebApiCrudWithSwagger\\Models\\Entities\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T07:08:49.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentAPIController.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger\\Controllers\\StudentAPIController.cs",
+              "RelativeDocumentMoniker": "ASP.NETCoreWebApiCrudWithSwagger\\Controllers\\StudentAPIController.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger\\Controllers\\StudentAPIController.cs",
+              "RelativeToolTip": "ASP.NETCoreWebApiCrudWithSwagger\\Controllers\\StudentAPIController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T06:35:58.034Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddEmployeeDto.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger\\Models\\AddEmployeeDto.cs",
+              "RelativeDocumentMoniker": "ASP.NETCoreWebApiCrudWithSwagger\\Models\\AddEmployeeDto.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger\\Models\\AddEmployeeDto.cs",
+              "RelativeToolTip": "ASP.NETCoreWebApiCrudWithSwagger\\Models\\AddEmployeeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T10:09:47.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UpdateEmployeeDto.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger\\Models\\UpdateEmployeeDto.cs",
+              "RelativeDocumentMoniker": "ASP.NETCoreWebApiCrudWithSwagger\\Models\\UpdateEmployeeDto.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger\\Models\\UpdateEmployeeDto.cs",
+              "RelativeToolTip": "ASP.NETCoreWebApiCrudWithSwagger\\Models\\UpdateEmployeeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T10:51:53.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ASP.NETCoreWebApiCrudWithSwagger\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\ASP.NETCoreWebApiCrudWithSwagger\\ASP.NETCoreWebApiCrudWithSwagger\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ASP.NETCoreWebApiCrudWithSwagger\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-22T05:42:33.5Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D004C2D6-6378-452C-B48B-EE1828288822}|MyWebApi.Api\\MyWebApi.Api.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolution\\mywebapi.api\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D004C2D6-6378-452C-B48B-EE1828288822}|MyWebApi.Api\\MyWebApi.Api.csproj|solutionrelative:mywebapi.api\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3B42FF-F3A6-451A-8CDA-B38E7EEEAA3C}|MyWebApi.Application\\MyWebApi.Application.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolution\\mywebapi.application\\features\\students\\commands\\createstudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3B42FF-F3A6-451A-8CDA-B38E7EEEAA3C}|MyWebApi.Application\\MyWebApi.Application.csproj|solutionrelative:mywebapi.application\\features\\students\\commands\\createstudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3B42FF-F3A6-451A-8CDA-B38E7EEEAA3C}|MyWebApi.Application\\MyWebApi.Application.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolution\\mywebapi.application\\validators\\updatestudentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3B42FF-F3A6-451A-8CDA-B38E7EEEAA3C}|MyWebApi.Application\\MyWebApi.Application.csproj|solutionrelative:mywebapi.application\\validators\\updatestudentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3B42FF-F3A6-451A-8CDA-B38E7EEEAA3C}|MyWebApi.Application\\MyWebApi.Application.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolution\\mywebapi.application\\validators\\getstudentbyidvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3B42FF-F3A6-451A-8CDA-B38E7EEEAA3C}|MyWebApi.Application\\MyWebApi.Application.csproj|solutionrelative:mywebapi.application\\validators\\getstudentbyidvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3B42FF-F3A6-451A-8CDA-B38E7EEEAA3C}|MyWebApi.Application\\MyWebApi.Application.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolution\\mywebapi.application\\validators\\deletestudentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3B42FF-F3A6-451A-8CDA-B38E7EEEAA3C}|MyWebApi.Application\\MyWebApi.Application.csproj|solutionrelative:mywebapi.application\\validators\\deletestudentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3B42FF-F3A6-451A-8CDA-B38E7EEEAA3C}|MyWebApi.Application\\MyWebApi.Application.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolution\\mywebapi.application\\validators\\createstudentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3B42FF-F3A6-451A-8CDA-B38E7EEEAA3C}|MyWebApi.Application\\MyWebApi.Application.csproj|solutionrelative:mywebapi.application\\validators\\createstudentvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D004C2D6-6378-452C-B48B-EE1828288822}|MyWebApi.Api\\MyWebApi.Api.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolution\\mywebapi.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D004C2D6-6378-452C-B48B-EE1828288822}|MyWebApi.Api\\MyWebApi.Api.csproj|solutionrelative:mywebapi.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D004C2D6-6378-452C-B48B-EE1828288822}|MyWebApi.Api\\MyWebApi.Api.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolution\\mywebapi.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D004C2D6-6378-452C-B48B-EE1828288822}|MyWebApi.Api\\MyWebApi.Api.csproj|solutionrelative:mywebapi.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B370638-73E0-44EB-86A2-36A3DB6B05AF}|MyWebApi.Domain\\MyWebApi.Domain.csproj|e:\\unifinelyearproject\\fyp\\mywebapisolution\\mywebapi.domain\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5B370638-73E0-44EB-86A2-36A3DB6B05AF}|MyWebApi.Domain\\MyWebApi.Domain.csproj|solutionrelative:mywebapi.domain\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolution\\MyWebApi.Api\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Api\\Controllers\\StudentsController.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolution\\MyWebApi.Api\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "MyWebApi.Api\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAIA0wDIAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-28T11:33:02.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UpdateStudentValidator.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolution\\MyWebApi.Application\\Validators\\UpdateStudentValidator.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Application\\Validators\\UpdateStudentValidator.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolution\\MyWebApi.Application\\Validators\\UpdateStudentValidator.cs",
+              "RelativeToolTip": "MyWebApi.Application\\Validators\\UpdateStudentValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAxwAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T09:41:46.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DeleteStudentValidator.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolution\\MyWebApi.Application\\Validators\\DeleteStudentValidator.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Application\\Validators\\DeleteStudentValidator.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolution\\MyWebApi.Application\\Validators\\DeleteStudentValidator.cs",
+              "RelativeToolTip": "MyWebApi.Application\\Validators\\DeleteStudentValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T09:41:43.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GetStudentByIdValidator.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolution\\MyWebApi.Application\\Validators\\GetStudentByIdValidator.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Application\\Validators\\GetStudentByIdValidator.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolution\\MyWebApi.Application\\Validators\\GetStudentByIdValidator.cs",
+              "RelativeToolTip": "MyWebApi.Application\\Validators\\GetStudentByIdValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T15:02:31.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Student.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolution\\MyWebApi.Domain\\Student.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Domain\\Student.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolution\\MyWebApi.Domain\\Student.cs",
+              "RelativeToolTip": "MyWebApi.Domain\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T14:53:25.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateStudentCommand.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolution\\MyWebApi.Application\\Features\\Students\\Commands\\CreateStudentCommand.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Application\\Features\\Students\\Commands\\CreateStudentCommand.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolution\\MyWebApi.Application\\Features\\Students\\Commands\\CreateStudentCommand.cs",
+              "RelativeToolTip": "MyWebApi.Application\\Features\\Students\\Commands\\CreateStudentCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T13:56:43.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateStudentValidator.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolution\\MyWebApi.Application\\Validators\\CreateStudentValidator.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Application\\Validators\\CreateStudentValidator.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolution\\MyWebApi.Application\\Validators\\CreateStudentValidator.cs",
+              "RelativeToolTip": "MyWebApi.Application\\Validators\\CreateStudentValidator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAxwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T13:28:50.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolution\\MyWebApi.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "MyWebApi.Api\\appsettings.json",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolution\\MyWebApi.Api\\appsettings.json",
+              "RelativeToolTip": "MyWebApi.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-15T13:15:51.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolution\\MyWebApi.Api\\Program.cs",
+              "RelativeDocumentMoniker": "MyWebApi.Api\\Program.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\MyWebApiSolution\\MyWebApi.Api\\Program.cs",
+              "RelativeToolTip": "MyWebApi.Api\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T13:01:07.362Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

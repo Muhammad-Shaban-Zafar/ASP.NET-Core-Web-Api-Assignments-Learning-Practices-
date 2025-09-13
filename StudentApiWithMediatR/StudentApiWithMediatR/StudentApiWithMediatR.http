@@ -1,0 +1,6 @@
+@StudentApiWithMediatR_HostAddress = http://localhost:5107
+
+GET {{StudentApiWithMediatR_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

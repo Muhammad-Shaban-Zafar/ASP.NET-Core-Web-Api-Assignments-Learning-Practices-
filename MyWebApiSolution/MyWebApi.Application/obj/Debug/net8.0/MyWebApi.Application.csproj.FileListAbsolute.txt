@@ -1,0 +1,17 @@
+E:\UniFinelYearProject\FYP\MyWebApiSolution\MyWebApi.Application\bin\Debug\net8.0\MyWebApi.Application.deps.json
+E:\UniFinelYearProject\FYP\MyWebApiSolution\MyWebApi.Application\bin\Debug\net8.0\MyWebApi.Application.dll
+E:\UniFinelYearProject\FYP\MyWebApiSolution\MyWebApi.Application\bin\Debug\net8.0\MyWebApi.Application.pdb
+E:\UniFinelYearProject\FYP\MyWebApiSolution\MyWebApi.Application\bin\Debug\net8.0\MyWebApi.Common.dll
+E:\UniFinelYearProject\FYP\MyWebApiSolution\MyWebApi.Application\bin\Debug\net8.0\MyWebApi.Domain.dll
+E:\UniFinelYearProject\FYP\MyWebApiSolution\MyWebApi.Application\bin\Debug\net8.0\MyWebApi.Common.pdb
+E:\UniFinelYearProject\FYP\MyWebApiSolution\MyWebApi.Application\bin\Debug\net8.0\MyWebApi.Domain.pdb
+E:\UniFinelYearProject\FYP\MyWebApiSolution\MyWebApi.Application\obj\Debug\net8.0\MyWebApi.Application.csproj.AssemblyReference.cache
+E:\UniFinelYearProject\FYP\MyWebApiSolution\MyWebApi.Application\obj\Debug\net8.0\MyWebApi.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\UniFinelYearProject\FYP\MyWebApiSolution\MyWebApi.Application\obj\Debug\net8.0\MyWebApi.Application.AssemblyInfoInputs.cache
+E:\UniFinelYearProject\FYP\MyWebApiSolution\MyWebApi.Application\obj\Debug\net8.0\MyWebApi.Application.AssemblyInfo.cs
+E:\UniFinelYearProject\FYP\MyWebApiSolution\MyWebApi.Application\obj\Debug\net8.0\MyWebApi.Application.csproj.CoreCompileInputs.cache
+E:\UniFinelYearProject\FYP\MyWebApiSolution\MyWebApi.Application\obj\Debug\net8.0\MyWebApi.3675710F.Up2Date
+E:\UniFinelYearProject\FYP\MyWebApiSolution\MyWebApi.Application\obj\Debug\net8.0\MyWebApi.Application.dll
+E:\UniFinelYearProject\FYP\MyWebApiSolution\MyWebApi.Application\obj\Debug\net8.0\refint\MyWebApi.Application.dll
+E:\UniFinelYearProject\FYP\MyWebApiSolution\MyWebApi.Application\obj\Debug\net8.0\MyWebApi.Application.pdb
+E:\UniFinelYearProject\FYP\MyWebApiSolution\MyWebApi.Application\obj\Debug\net8.0\ref\MyWebApi.Application.dll

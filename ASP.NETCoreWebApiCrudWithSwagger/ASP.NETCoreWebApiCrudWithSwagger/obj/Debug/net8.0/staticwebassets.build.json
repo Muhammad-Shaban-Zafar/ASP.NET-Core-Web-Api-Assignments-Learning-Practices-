@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "ILeRV61MT775d5ibCM7MRuobed0bicg1Pt39aw/erFk=",
+  "Source": "ASP.NETCoreWebApiCrudWithSwagger",
+  "BasePath": "_content/ASP.NETCoreWebApiCrudWithSwagger",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

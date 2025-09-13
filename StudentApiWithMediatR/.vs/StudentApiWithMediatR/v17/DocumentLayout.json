@@ -1,0 +1,350 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|e:\\unifinelyearproject\\fyp\\studentapiwithmediatr\\studentapiwithmediatr\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|solutionrelative:studentapiwithmediatr\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|e:\\unifinelyearproject\\fyp\\studentapiwithmediatr\\studentapiwithmediatr\\application\\students\\commands\\createstudenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|solutionrelative:studentapiwithmediatr\\application\\students\\commands\\createstudenthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|e:\\unifinelyearproject\\fyp\\studentapiwithmediatr\\studentapiwithmediatr\\application\\students\\commands\\createstudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|solutionrelative:studentapiwithmediatr\\application\\students\\commands\\createstudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|e:\\unifinelyearproject\\fyp\\studentapiwithmediatr\\studentapiwithmediatr\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|solutionrelative:studentapiwithmediatr\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|e:\\unifinelyearproject\\fyp\\studentapiwithmediatr\\studentapiwithmediatr\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|solutionrelative:studentapiwithmediatr\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|e:\\unifinelyearproject\\fyp\\studentapiwithmediatr\\studentapiwithmediatr\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|solutionrelative:studentapiwithmediatr\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|e:\\unifinelyearproject\\fyp\\studentapiwithmediatr\\studentapiwithmediatr\\application\\students\\queries\\getallstudentsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|solutionrelative:studentapiwithmediatr\\application\\students\\queries\\getallstudentsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|e:\\unifinelyearproject\\fyp\\studentapiwithmediatr\\studentapiwithmediatr\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|solutionrelative:studentapiwithmediatr\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|e:\\unifinelyearproject\\fyp\\studentapiwithmediatr\\studentapiwithmediatr\\application\\students\\commands\\deletestudentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|solutionrelative:studentapiwithmediatr\\application\\students\\commands\\deletestudentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|e:\\unifinelyearproject\\fyp\\studentapiwithmediatr\\studentapiwithmediatr\\application\\students\\commands\\deletestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|solutionrelative:studentapiwithmediatr\\application\\students\\commands\\deletestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|e:\\unifinelyearproject\\fyp\\studentapiwithmediatr\\studentapiwithmediatr\\application\\students\\commands\\updatestudentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|solutionrelative:studentapiwithmediatr\\application\\students\\commands\\updatestudentcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|e:\\unifinelyearproject\\fyp\\studentapiwithmediatr\\studentapiwithmediatr\\application\\students\\commands\\updatestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|solutionrelative:studentapiwithmediatr\\application\\students\\commands\\updatestudentcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|e:\\unifinelyearproject\\fyp\\studentapiwithmediatr\\studentapiwithmediatr\\application\\students\\queries\\getallstudentsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|solutionrelative:studentapiwithmediatr\\application\\students\\queries\\getallstudentsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|e:\\unifinelyearproject\\fyp\\studentapiwithmediatr\\studentapiwithmediatr\\application\\students\\queries\\getstudentbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|solutionrelative:studentapiwithmediatr\\application\\students\\queries\\getstudentbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|e:\\unifinelyearproject\\fyp\\studentapiwithmediatr\\studentapiwithmediatr\\application\\students\\queries\\getstudentbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|solutionrelative:studentapiwithmediatr\\application\\students\\queries\\getstudentbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|e:\\unifinelyearproject\\fyp\\studentapiwithmediatr\\studentapiwithmediatr\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|solutionrelative:studentapiwithmediatr\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|e:\\unifinelyearproject\\fyp\\studentapiwithmediatr\\studentapiwithmediatr\\models\\studentstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|solutionrelative:studentapiwithmediatr\\models\\studentstore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|e:\\unifinelyearproject\\fyp\\studentapiwithmediatr\\studentapiwithmediatr\\studentapiwithmediatr.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|solutionrelative:studentapiwithmediatr\\studentapiwithmediatr.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|e:\\unifinelyearproject\\fyp\\studentapiwithmediatr\\studentapiwithmediatr\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|solutionrelative:studentapiwithmediatr\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|e:\\unifinelyearproject\\fyp\\studentapiwithmediatr\\studentapiwithmediatr\\migrations\\20250721104116_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCDDC862-B082-4779-AA24-AA78CDF500EF}|StudentApiWithMediatR\\StudentApiWithMediatR.csproj|solutionrelative:studentapiwithmediatr\\migrations\\20250721104116_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "StudentApiWithMediatR\\Controllers\\StudentsController.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "StudentApiWithMediatR\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T10:04:28.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateStudentCommand.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Application\\Students\\Commands\\CreateStudentCommand.cs",
+              "RelativeDocumentMoniker": "StudentApiWithMediatR\\Application\\Students\\Commands\\CreateStudentCommand.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Application\\Students\\Commands\\CreateStudentCommand.cs",
+              "RelativeToolTip": "StudentApiWithMediatR\\Application\\Students\\Commands\\CreateStudentCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T10:58:53.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CreateStudentHandler.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Application\\Students\\Commands\\CreateStudentHandler.cs",
+              "RelativeDocumentMoniker": "StudentApiWithMediatR\\Application\\Students\\Commands\\CreateStudentHandler.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Application\\Students\\Commands\\CreateStudentHandler.cs",
+              "RelativeToolTip": "StudentApiWithMediatR\\Application\\Students\\Commands\\CreateStudentHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T10:59:51.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "StudentApiWithMediatR\\Models\\Student.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Models\\Student.cs",
+              "RelativeToolTip": "StudentApiWithMediatR\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T09:44:52.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\appsettings.json",
+              "RelativeDocumentMoniker": "StudentApiWithMediatR\\appsettings.json",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\appsettings.json",
+              "RelativeToolTip": "StudentApiWithMediatR\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-19T13:07:08.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetAllStudentsQueryHandler.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Application\\Students\\Queries\\GetAllStudentsQueryHandler.cs",
+              "RelativeDocumentMoniker": "StudentApiWithMediatR\\Application\\Students\\Queries\\GetAllStudentsQueryHandler.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Application\\Students\\Queries\\GetAllStudentsQueryHandler.cs",
+              "RelativeToolTip": "StudentApiWithMediatR\\Application\\Students\\Queries\\GetAllStudentsQueryHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwBEAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T11:16:48.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "StudentApiWithMediatR\\Data\\AppDbContext.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "StudentApiWithMediatR\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T09:46:42.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Program.cs",
+              "RelativeDocumentMoniker": "StudentApiWithMediatR\\Program.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Program.cs",
+              "RelativeToolTip": "StudentApiWithMediatR\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T09:40:27.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DeleteStudentCommandHandler.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Application\\Students\\Commands\\DeleteStudentCommandHandler.cs",
+              "RelativeDocumentMoniker": "StudentApiWithMediatR\\Application\\Students\\Commands\\DeleteStudentCommandHandler.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Application\\Students\\Commands\\DeleteStudentCommandHandler.cs",
+              "RelativeToolTip": "StudentApiWithMediatR\\Application\\Students\\Commands\\DeleteStudentCommandHandler.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAIwBwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T08:03:32.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DeleteStudentCommand.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Application\\Students\\Commands\\DeleteStudentCommand.cs",
+              "RelativeDocumentMoniker": "StudentApiWithMediatR\\Application\\Students\\Commands\\DeleteStudentCommand.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Application\\Students\\Commands\\DeleteStudentCommand.cs",
+              "RelativeToolTip": "StudentApiWithMediatR\\Application\\Students\\Commands\\DeleteStudentCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T08:03:06.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UpdateStudentCommandHandler.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Application\\Students\\Commands\\UpdateStudentCommandHandler.cs",
+              "RelativeDocumentMoniker": "StudentApiWithMediatR\\Application\\Students\\Commands\\UpdateStudentCommandHandler.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Application\\Students\\Commands\\UpdateStudentCommandHandler.cs",
+              "RelativeToolTip": "StudentApiWithMediatR\\Application\\Students\\Commands\\UpdateStudentCommandHandler.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA4wB8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T07:04:44.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UpdateStudentCommand.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Application\\Students\\Commands\\UpdateStudentCommand.cs",
+              "RelativeDocumentMoniker": "StudentApiWithMediatR\\Application\\Students\\Commands\\UpdateStudentCommand.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Application\\Students\\Commands\\UpdateStudentCommand.cs",
+              "RelativeToolTip": "StudentApiWithMediatR\\Application\\Students\\Commands\\UpdateStudentCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T07:03:57.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GetAllStudentsQuery.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Application\\Students\\Queries\\GetAllStudentsQuery.cs",
+              "RelativeDocumentMoniker": "StudentApiWithMediatR\\Application\\Students\\Queries\\GetAllStudentsQuery.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Application\\Students\\Queries\\GetAllStudentsQuery.cs",
+              "RelativeToolTip": "StudentApiWithMediatR\\Application\\Students\\Queries\\GetAllStudentsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T11:16:17.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GetStudentByIdQuery.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Application\\Students\\Queries\\GetStudentByIdQuery.cs",
+              "RelativeDocumentMoniker": "StudentApiWithMediatR\\Application\\Students\\Queries\\GetStudentByIdQuery.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Application\\Students\\Queries\\GetStudentByIdQuery.cs",
+              "RelativeToolTip": "StudentApiWithMediatR\\Application\\Students\\Queries\\GetStudentByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T05:53:24.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GetStudentByIdQueryHandler.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Application\\Students\\Queries\\GetStudentByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "StudentApiWithMediatR\\Application\\Students\\Queries\\GetStudentByIdQueryHandler.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Application\\Students\\Queries\\GetStudentByIdQueryHandler.cs",
+              "RelativeToolTip": "StudentApiWithMediatR\\Application\\Students\\Queries\\GetStudentByIdQueryHandler.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T05:54:18.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "20250721104116_InitialCreate.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Migrations\\20250721104116_InitialCreate.cs",
+              "RelativeDocumentMoniker": "StudentApiWithMediatR\\Migrations\\20250721104116_InitialCreate.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Migrations\\20250721104116_InitialCreate.cs",
+              "RelativeToolTip": "StudentApiWithMediatR\\Migrations\\20250721104116_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T10:41:16.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "StudentApiWithMediatR\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "StudentApiWithMediatR\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-19T13:28:20.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StudentStore.cs",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Models\\StudentStore.cs",
+              "RelativeDocumentMoniker": "StudentApiWithMediatR\\Models\\StudentStore.cs",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Models\\StudentStore.cs",
+              "RelativeToolTip": "StudentApiWithMediatR\\Models\\StudentStore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T07:32:55.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "StudentApiWithMediatR.csproj",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\StudentApiWithMediatR.csproj",
+              "RelativeDocumentMoniker": "StudentApiWithMediatR\\StudentApiWithMediatR.csproj",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\StudentApiWithMediatR.csproj",
+              "RelativeToolTip": "StudentApiWithMediatR\\StudentApiWithMediatR.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-07-19T09:41:40.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "StudentApiWithMediatR\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\UniFinelYearProject\\FYP\\StudentApiWithMediatR\\StudentApiWithMediatR\\Properties\\launchSettings.json",
+              "RelativeToolTip": "StudentApiWithMediatR\\Properties\\launchSettings.json",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-19T09:33:41.523Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
